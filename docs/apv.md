@@ -382,11 +382,17 @@ Uitzondering kan gegeven worden door het Crimineel Aanspreekpunt.
 
 ### **Artikel 24 - Roleplay & Ledenaantal Criminele Organisaties**
 
-1. Criminele organisaties mogen maximaal 20 leden hebben, naast de 20 leden maximaal 2 meelopers.
-2. Samenwerking tussen criminele organisaties is toegestaan met maximaal 2 gangs, met een totaal van maximaal 6 leden van beide gangs samen. Mits als doelstelling hier een roleplay aan gekoppeld is. (niet voor het opzoeken van actie zoals jagen, rippen of vergelijkbare situaties).
-3. Politie-invallen mogen worden gecounterd door maximaal twee groepen met in totaal 25 personen.
-4. Samenwerkingen tussen officiële organisaties moeten worden gemeld via het daarvoor bestemde kanaal in de Discord.
-5. Bij negatieve uitstraling van de organisatie (denk daarbij aan warns / combatgedrag ect.) kunnen sancties volgen.
+1. Criminele organisaties mogen maximaal 25 leden hebben. Per actie of scenario mogen maximaal 20 leden van één organisatie tegelijk deelnemen.
+2. Samenwerking tussen criminele organisaties is toegestaan met maximaal 2 organisaties en in totaal maximaal 6 leden van beide organisaties samen. Aan de samenwerking moet een roleplaydoel gekoppeld zijn. Samenwerken om actie op te zoeken, zoals jagen, rippen of vergelijkbare situaties, is niet toegestaan.
+3. Voor grotere roleplayscenario's kan van het maximum uit lid 2 worden afgeweken. Hiervoor geldt:
+    * De samenwerking wordt vooraf aangevraagd via een ticket met goedkeuring van CA of SA+;
+    * in de aanvraag staan het doel van het scenario, de betrokken organisaties, het verwachte aantal deelnemers en de geplande duur;
+    * de samenwerking geldt alleen voor het goedgekeurde scenario en vervalt zodra dat scenario is afgerond;
+    * het maximum van 20 leden per organisatie per actie (lid 1) blijft gelden.
+    * Een samenwerking volgens lid 3 mag niet worden gebruikt om voordeel te halen in combat buiten het goedgekeurde scenario. Bij misbruik kan CA de goedkeuring direct intrekken en sancties opleggen volgens dit artikel.
+4. het counteren van politie-invallen met 25 personen. Kijk of dit nog klopt nu één gang 25 leden mag hebben, maar met maximaal 20 per actie.
+5. Samenwerkingen tussen officiële organisaties moeten worden gemeld via het daarvoor bestemde kanaal in de Discord.
+6. Bij negatieve uitstraling van de organisatie (denk daarbij aan warns / combatgedrag ect.) kunnen sancties volgen.
 
 → **Sanctie:** Sanctie door CA, mogelijk opschorting van de organisatie.
 
