@@ -390,9 +390,8 @@ Uitzondering kan gegeven worden door het Crimineel Aanspreekpunt.
     * de samenwerking geldt alleen voor het goedgekeurde scenario en vervalt zodra dat scenario is afgerond;
     * het maximum van 20 leden per organisatie per actie (lid 1) blijft gelden.
     * Een samenwerking volgens lid 3 mag niet worden gebruikt om voordeel te halen in combat buiten het goedgekeurde scenario. Bij misbruik kan CA de goedkeuring direct intrekken en sancties opleggen volgens dit artikel.
-4. het counteren van politie-invallen met 25 personen. Kijk of dit nog klopt nu één gang 25 leden mag hebben, maar met maximaal 20 per actie.
-5. Samenwerkingen tussen officiële organisaties moeten worden gemeld via het daarvoor bestemde kanaal in de Discord.
-6. Bij negatieve uitstraling van de organisatie (denk daarbij aan warns / combatgedrag ect.) kunnen sancties volgen.
+4. Samenwerkingen tussen officiële organisaties moeten worden gemeld via het daarvoor bestemde kanaal in de Discord.
+5. Bij negatieve uitstraling van de organisatie (denk daarbij aan warns / combatgedrag ect.) kunnen sancties volgen.
 
 → **Sanctie:** Sanctie door CA, mogelijk opschorting van de organisatie.
 
