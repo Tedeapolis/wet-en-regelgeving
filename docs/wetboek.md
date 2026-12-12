@@ -686,6 +686,7 @@ Onder terroristisch misdrijf/daad wordt verstaan het oogmerk om de bevolking of 
 
 | Illegale voertuigen | Soort  |
 |---------------------|--------|
+| Camper              | Auto   |
 | Cliffhanger         | Motor  |
 | Dune Buggy          | Buggy  |
 | Manchez             | Motor  |
