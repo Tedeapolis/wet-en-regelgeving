@@ -217,6 +217,8 @@ In alle andere gevallen, zoals wanneer het mêlee-wapen zich buiten armlengte be
 1. Het gebruik van software of hulpmiddelen van derden (cheats) om voordeel te behalen in het spel is verboden.
 2. Dit artikel geldt ook voor de Discord-client. Het gebruik van bijvoorbeeld **BetterDiscord** of soortgelijke clients is niet toegestaan.
 3. Stretched resolutie mag ook niet. Hiermee pak je ook een oneerlijk voordeel.
+4. Ook word je bij ons gebanned als je de richtlijnen van CFX overtreedt. 
+5. Mocht je cheaten op andere server word je bij ons ook gebanned. 
 
 → **Sanctie:** Categorie 7.
 
