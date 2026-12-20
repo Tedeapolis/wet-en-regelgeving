@@ -537,6 +537,16 @@ Uitzondering kan gegeven worden door het Crimineel Aanspreekpunt.
 
 ---
 
+### **Artikel 36 – Neutraliteit ambulancedienst**
+
+1. Ambulancepersoon is neutraal. Het is niet toegestaan een ambulancier te dwingen een persoon niet te behandelen of omhoog te helpen.
+2. Ambulanciers zijn verplicht iedere gewonde te helpen, ongeacht of die crimineel, politie of burger is, tenzij de situatie op dat moment onveilig wordt ingeschat (bijv. door een actieve schietpartij).
+3. Uitzonderingen (bijv. een gepland ontvoeringsscenario) alleen met vooraf toestemming van staff.
+
+→ **Sanctie:** Categorie 2
+
+---
+
 ## **Narcopolis**
 
 Onderstaande regels zijn er alleen op Narcopolis
