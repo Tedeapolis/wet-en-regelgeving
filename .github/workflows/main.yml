@@ -27,11 +27,27 @@ jobs:
       - run: pip install -r requirements.txt
       - run: mkdocs gh-deploy --force
       - name: Discord Commits
-        uses: Tedeapolis/discord-commits@v1.2.5
+        uses: Tedeapolis/discord-commits@v2.1.0
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         if: "${{ env.WEBHOOK != '' }}"
         with:
+          url: "{{ github.context.payload.compare }}"
           webhook: ${{ secrets.DISCORD_WEBHOOK }}
-          message: "Successful commit to **{{ github.context.payload.repository.name}}**.\nDiff: {{ github.context.payload.compare }}"
-          embed: '{"title":"{{ commit.title }}","description":"{{ commit.description }}","url":"{{ commit.url }}","author":{"name":"{{ commit.author.name }}","icon_url":"https://github.com/{{ commit.author.username ?? commit.author.name }}.png"}}'
+          content: "<@&1587953795206484160>"
+          message: "{{ length }} nieuwe wijziging(en) in de wet- en regelgeving"
+          icon_url: "https://i.imgur.com/MzAKw8M.png"
+          author: "Tedeapolis"
+          embed: >
+            {
+              "color": 31668,
+              "description": "{{ commit.description }}",
+              "author": {
+                "name": "{{ commit.title }}",
+                "url": "{{ commit.url }}"
+              },
+              "footer": {
+                "text": "{{ commit.author.name }}",
+                "icon_url": "https://github.com/{{ commit.author.username ?? commit.author.name }}.png"
+              }
+            }
